@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:46:42.944Z",
+ "updated": "2026-11-30T08:47:53.591Z",
  "report": [
   {
    "source": "Aeon",
@@ -24,105 +24,201 @@
   },
   {
    "source": "The Cut",
-   "count": 20
+   "count": 19
   }
  ],
  "articles": [
+  {
+   "source": "Literary Hub",
+   "title": "The Literary Film & TV You Need to Stream in December",
+   "url": "https://lithub.com/the-literary-film-tv-you-need-to-stream-in-december-2026/",
+   "blurb": "Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever you want, of course…",
+   "author": "Emily Temple",
+   "date": "2026-11-30T08:40:51.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "On Eastern Storytelling, Jung, and Creating Complex Characters",
+   "url": "https://lithub.com/on-eastern-storytelling-jung-and-creating-complex-characters/",
+   "blurb": "This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authentic. This crisis o…",
+   "author": "Henry Lien",
+   "date": "2026-11-30T08:30:13.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "This Week in Literary History: Isaac Asimov’s I, Robot is Published",
+   "url": "https://lithub.com/this-week-in-literary-history-isaac-asimovs-i-robot-is-published/",
+   "blurb": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused on science fiction…",
+   "author": "Literary Hub",
+   "date": "2026-11-30T08:15:28.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
+   "url": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/",
+   "blurb": "The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that defined so much of…",
+   "author": "Gabrielle Bellot",
+   "date": "2026-11-30T08:11:17.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Between You a River",
+   "url": "https://lithub.com/between-you-a-river/",
+   "blurb": "Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the",
+   "author": "Lit Hub Excerpts",
+   "date": "2026-11-30T08:00:18.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Cyber Monday Deals Are Starting Early — Here’s What to Shop",
+   "url": "http://www.thecut.com/article/best-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "The best sales in every category.",
+   "author": "Hanna Flanagan",
+   "date": "2026-11-30T01:55:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "These Cyber Monday Activewear Deals Are On Now: Alo, Gymshark, Nike",
+   "url": "http://www.thecut.com/article/best-black-friday-cyber-monday-activewear-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "So you can get a head start on your New Year’s resolution to hit the gym.",
+   "author": "Jaharia Knowles",
+   "date": "2026-11-30T01:10:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "My Favorite K-Beauty Products Are Already on Sale for Cyber Monday",
+   "url": "http://www.thecut.com/article/black-friday-cyber-monday-k-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Deals on Skin1004, Medicube, Cosrx, and more.",
+   "author": "Carol Lee",
+   "date": "2026-11-30T01:01:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "87 Beauty Gifts on Sale for Black Friday and Cyber Monday",
+   "url": "http://www.thecut.com/article/best-black-friday-beauty-gifts-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "If gift-giving was a competition, you’d win.",
+   "author": "Carol Lee",
+   "date": "2026-11-30T00:45:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Quince Black Friday and Cyber Monday Deals We’re Adding to Our Carts",
+   "url": "http://www.thecut.com/article/best-quince-black-friday-sale-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Including candles and affordable cashmere sweaters.",
+   "author": "Hanna Flanagan",
+   "date": "2026-11-30T00:19:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "113 Black Friday and Cyber Monday Fashion Deals Cut Editors Are Shopping",
+   "url": "http://www.thecut.com/article/best-black-friday-fashion-sales-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "From Aritzia, Madewell, Nordstrom, Reformation, and more.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-11-30T00:07:00.000Z"
+  },
   {
    "source": "The Cut",
    "title": "224 Best Black Friday Deals You Can Still Shop This Weekend",
    "url": "http://www.thecut.com/article/best-black-friday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "From Amazon, Sephora, Ulta, Walmart, and more.",
    "author": "Hanna Flanagan",
-   "date": "2026-11-28T20:08:00.000Z"
+   "date": "2026-11-29T23:56:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "27 Quince Black Friday Deals That Are Cut Editor-Approved",
-   "url": "http://www.thecut.com/article/best-quince-black-friday-sale-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Including candles and affordable cashmere.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-28T20:03:00.000Z"
+   "title": "Almost Every Cut Beauty Closet Product Is on Sale for Cyber Monday",
+   "url": "http://www.thecut.com/article/cut-beauty-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Deals on Cut editor-loved skin care, hair care, makeup, and more.",
+   "author": "The Cut",
+   "date": "2026-11-29T21:36:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "My Favorite K-Beauty Products Are Still on Sale This Weekend for Black Friday",
-   "url": "http://www.thecut.com/article/black-friday-cyber-monday-k-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Deals on Skin1004, Medicube, Cosrx, and more.",
-   "author": "Carol Lee",
-   "date": "2026-11-28T19:50:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Best Black Friday Activewear Deals: Alo, Gymshark, Nike, and More",
-   "url": "http://www.thecut.com/article/best-black-friday-cyber-monday-activewear-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "So you can get a head start on your New Year’s resolution to hit the gym.",
-   "author": "Jaharia Knowles",
-   "date": "2026-11-28T19:39:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "These Are the Reformation Black Friday Deals I’d Buy as a Shopping Editor",
-   "url": "http://www.thecut.com/article/best-reformation-black-friday-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on sweaters, holiday dresses, outerwear, and more.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-28T19:12:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "These Black Friday Bedding and Home Deals Are Still Happening",
+   "title": "The Best Cyber Monday Bedding and Home Deals",
    "url": "http://www.thecut.com/article/black-friday-cyber-monday-bedding-home-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Save on items from Wayfair, Crate & Barrel, Brooklinen, and more.",
    "author": "Chinea Rodriguez",
-   "date": "2026-11-28T19:08:00.000Z"
+   "date": "2026-11-29T20:58:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "Live-Tracking the Best Net-a-Porter Black Friday Deals",
+   "title": "These Cozy J.Crew Pajamas Are Still 50 Percent Off for Cyber Monday",
+   "url": "http://www.thecut.com/article/j-crew-pajamas-black-friday-cyber-monday-sale.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Get a set for yourself and your loved ones.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-11-29T20:44:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Live-Tracking the Best Net-a-Porter Cyber Monday Deals",
    "url": "http://www.thecut.com/article/best-net-a-porter-black-friday-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Save on Agolde, Khaite, Leset, and more luxury fashion brands.",
    "author": "Hanna Flanagan",
-   "date": "2026-11-28T18:55:00.000Z"
+   "date": "2026-11-29T20:21:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "So Many Cut Fashion Closet Essentials Are on Sale for Black Friday",
-   "url": "http://www.thecut.com/article/cut-fashion-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on our most-worn jeans, sweaters, and accessories.",
-   "author": "The Cut",
-   "date": "2026-11-28T18:24:00.000Z"
+   "title": "Live-Tracking the Best Cyber Monday Tech Deals From Apple, Oura, and More",
+   "url": "http://www.thecut.com/article/black-friday-cyber-monday-tech-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Save on kitchen appliances, beauty devices, headphones, iPads, and more.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-11-29T20:00:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "81 Best Beauty Gifts You Can Still Buy On Sale",
-   "url": "http://www.thecut.com/article/best-black-friday-beauty-gifts-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "If gift-giving was a competition, you’d win.",
-   "author": "Carol Lee",
-   "date": "2026-11-28T17:37:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "78 Black Friday Beauty Deals Our Beauty Editor Is Adding to Cart",
-   "url": "http://www.thecut.com/article/black-friday-cyber-monday-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Itching to splurge on an LED mask? Right this way.",
-   "author": "Asia Milia Ware",
-   "date": "2026-11-28T17:15:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "We’re Live-Tracking Amazon’s Black Friday Sale: These Are the Best Deals",
+   "title": "We’re Live-Tracking Amazon’s Cyber Monday Sale: These Are the Best Deals",
    "url": "http://www.thecut.com/article/black-friday-cyber-monday-amazon-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Including Beats headphones, Levi’s jeans, and a Dyson Airwrap.",
    "author": "Chinea Rodriguez",
-   "date": "2026-11-28T16:54:00.000Z"
+   "date": "2026-11-29T19:50:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "102 Best Black Friday Fashion Deals That Are Still Available",
-   "url": "http://www.thecut.com/article/best-black-friday-fashion-sales-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "From Aritzia, Madewell, Nordstrom, Reformation, and more.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-11-28T16:10:00.000Z"
+   "title": "75 Cyber Monday Deals Our Beauty Editor Is Adding to Cart",
+   "url": "http://www.thecut.com/article/black-friday-cyber-monday-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Itching to splurge on an LED mask? Right this way.",
+   "author": "Asia Milia Ware",
+   "date": "2026-11-29T19:41:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "So Many Cut Fashion Closet Essentials Are on Sale for Cyber Monday",
+   "url": "http://www.thecut.com/article/cut-fashion-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Save on our most-worn jeans, sweaters, and accessories.",
+   "author": "The Cut",
+   "date": "2026-11-29T19:10:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "These Are the Reformation Cyber Monday Deals I’d Buy as a Shopping Editor",
+   "url": "http://www.thecut.com/article/best-reformation-black-friday-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Save on sweaters, holiday dresses, outerwear, and more.",
+   "author": "Hanna Flanagan",
+   "date": "2026-11-29T18:56:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Amelia Dimoldenberg Takes Chicken Shop Date to Couples Therapy",
+   "url": "http://www.thecut.com/article/amelia-dimoldenberg-takes-chicken-shop-to-couples-therapy.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Dimoldenberg sat down with sex and relationship therapist Esther Perel for the final episode of her beloved web series.",
+   "author": "Sam Reed",
+   "date": "2026-11-29T16:59:11.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "These are the Hottest Things",
+   "url": "https://nautil.us/these-are-the-hottest-things-1287054/",
+   "blurb": "From the most extreme heat in the universe (8 trillion degrees F) to the best-selling book of all time (Don Quixote ~ 500 million copies)",
+   "author": "Jason Socrates Bardi",
+   "date": "2026-11-29T15:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Jordon Hudson Is Still Rooting For Ex-Boyfriend Bill Belichick",
+   "url": "http://www.thecut.com/article/jordon-hudson-is-still-rooting-for-ex-bill-belichick.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Hudson was spotted at Belichick’s UNC football game on Saturday.",
+   "author": "Sam Reed",
+   "date": "2026-11-29T14:27:24.000Z"
   },
   {
    "source": "The Cut",
@@ -131,22 +227,6 @@
    "blurb": "Uranus and Pluto are linking up and bringing along changes in how we communicate, think, and govern — like it or not.",
    "author": "Aliza Kelly",
    "date": "2026-11-28T16:00:23.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Live-Tracking the Best Black Friday Tech Deals From Apple, Dyson, and More",
-   "url": "http://www.thecut.com/article/black-friday-cyber-monday-tech-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on kitchen appliances, beauty devices, headphones, iPads, and more.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-11-28T15:45:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "These Cozy J.Crew Pajamas Are Still 50 Percent Off for Black Friday",
-   "url": "http://www.thecut.com/article/j-crew-pajamas-black-friday-cyber-monday-sale.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Get a set for yourself and your loved ones.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-11-28T15:20:00.000Z"
   },
   {
    "source": "Nautilus",
@@ -173,38 +253,6 @@
    "date": "2026-11-28T11:30:32.000Z"
   },
   {
-   "source": "The Cut",
-   "title": "Levi’s Is Offering Up to 50 Percent Off Everything Sitewide for Black Friday",
-   "url": "http://www.thecut.com/article/best-levis-jean-deals.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on denim and fall essentials.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-28T00:41:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Lululemon’s Founder Is Saying Offensive Things Again",
-   "url": "http://www.thecut.com/article/lululemons-founder-is-under-fire-for-sexist-comments.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Chip Wilson was invited to speak at a women’s leadership conference, and things did not go well.",
-   "author": "Sam Reed",
-   "date": "2026-11-28T00:14:39.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Woman Sleeping With a Three-Guy Roster",
-   "url": "http://www.thecut.com/article/new-sex-diaries-story-the-woman-sleeping-with-a-three-guy-roster.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "In this week’s story, a 39-year-old New Yorker sexts like the wind.",
-   "author": "Alyssa Shelasky",
-   "date": "2026-11-28T00:00:50.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "What’s Going on With JoJo Siwa and Chris Hughes?",
-   "url": "http://www.thecut.com/article/jojo-siwa-and-chris-hughes-have-reportedly-split.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Siwa and Hughes have reportedly split after almost a year and a half together.",
-   "author": "Sam Reed",
-   "date": "2026-11-27T21:11:27.000Z"
-  },
-  {
    "source": "Nautilus",
    "title": "The Next Frontier for Cancer Research? Space",
    "url": "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099/",
@@ -219,14 +267,6 @@
    "blurb": "Ra vs. Apophis, round infinity",
    "author": "Jake Currie",
    "date": "2026-11-27T19:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Medicube’s 40 Percent Off Black Friday Deal Won’t Last",
-   "url": "http://www.thecut.com/article/best-amazon-prime-day-medicube-deals.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Here’s everything you need to know about it.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-27T17:46:00.000Z"
   },
   {
    "source": "Nautilus",
@@ -277,14 +317,6 @@
    "date": "2026-11-26T17:00:00.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "The Rise of the Fire Creatures",
-   "url": "https://nautil.us/the-rise-of-the-fire-creatures-1287034/",
-   "blurb": "When human beings learned to tame heat and light we became a different species altogether",
-   "author": "Olivia Judson",
-   "date": "2026-11-26T15:00:00.000Z"
-  },
-  {
    "source": "Aeon",
    "title": "The pretendian wars",
    "url": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
@@ -323,46 +355,6 @@
    "blurb": "On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Locomotive",
    "author": "Shawn Gude",
    "date": "2026-11-25T09:00:25.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine",
-   "url": "https://lithub.com/1918-or-2014-on-russias-cyclical-aggression-against-ukraine/",
-   "blurb": "Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike. Another—with a",
-   "author": "Illia Ponomarenko",
-   "date": "2026-11-25T08:45:07.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Finding My Way in the Wilderness with Brush and Pen",
-   "url": "https://lithub.com/finding-my-way-in-the-wilderness-with-brush-and-pen/",
-   "blurb": "In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove",
-   "author": "Rob Mullen",
-   "date": "2026-11-25T08:35:48.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "November’s Best Reviewed Fiction",
-   "url": "https://lithub.com/novembers-best-reviewed-fiction-2026/",
-   "blurb": "Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1. Stations by Louise",
-   "author": "Book Marks",
-   "date": "2026-11-25T08:19:37.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "November’s Best Reviewed Nonfiction",
-   "url": "https://lithub.com/novembers-best-reviewed-nonfiction-2026/",
-   "blurb": "Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks, Lit Hub’s home fo…",
-   "author": "Book Marks",
-   "date": "2026-11-25T08:15:39.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "5 Book Reviews You Need to Read This Week",
-   "url": "https://lithub.com/5-book-reviews-you-need-to-read-this-week-24/",
-   "blurb": "Our goodie bag of gorgeous reviews this week includes S. C. Cornell on Don DeLillo’s Amazons, Lauren Oyler on the stories of Donald Barthelme, Blair Braverman on Daniel Duane’s Yosemite Falls, Ron Charles on Daisy Johnson’s Long Wave, an…",
-   "author": "Book Marks",
-   "date": "2026-11-25T08:00:43.000Z"
   },
   {
    "source": "The Paris Review",
