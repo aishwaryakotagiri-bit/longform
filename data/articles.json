@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T08:47:53.591Z",
+ "updated": "2026-12-01T16:21:32.732Z",
  "report": [
   {
    "source": "Aeon",
-   "count": 11
+   "count": 12
   },
   {
    "source": "Literary Hub",
-   "count": 9
+   "count": 8
   },
   {
    "source": "The Paris Review",
@@ -30,115 +30,195 @@
  "articles": [
   {
    "source": "Literary Hub",
-   "title": "The Literary Film & TV You Need to Stream in December",
-   "url": "https://lithub.com/the-literary-film-tv-you-need-to-stream-in-december-2026/",
-   "blurb": "Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever you want, of course…",
-   "author": "Emily Temple",
-   "date": "2026-11-30T08:40:51.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "On Eastern Storytelling, Jung, and Creating Complex Characters",
-   "url": "https://lithub.com/on-eastern-storytelling-jung-and-creating-complex-characters/",
-   "blurb": "This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authentic. This crisis o…",
-   "author": "Henry Lien",
-   "date": "2026-11-30T08:30:13.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "This Week in Literary History: Isaac Asimov’s I, Robot is Published",
-   "url": "https://lithub.com/this-week-in-literary-history-isaac-asimovs-i-robot-is-published/",
-   "blurb": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused on science fiction…",
+   "title": "Announcing the winner of the Restless Books 2026 Kellman Prize for New Immigrant Writing.",
+   "url": "https://lithub.com/announcing-the-winner-of-the-restless-books-2026-kellman-prize-for-new-immigrant-writing/",
+   "blurb": "Literary Hub is pleased to announce the winner of the Restless Books 2026 Kellman Prize for Immigrant Literature, an annual award given to a first-time, first-generation immigrant author. This year’s prize goes to Admir Skodo for his deb…",
    "author": "Literary Hub",
-   "date": "2026-11-30T08:15:28.000Z"
+   "date": "2026-12-01T15:43:59.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "There’s a Cosmic “Cat’s Tail” Stretching Across 93 Billion Miles of Space",
+   "url": "https://nautil.us/theres-a-cosmic-cats-tail-stretching-across-93-billion-miles-of-space-1287215/",
+   "blurb": "That’s a long tail",
+   "author": "David Nield",
+   "date": "2026-12-01T15:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Meditations on Death, the Energy Fueling Life’s Evolution, and Memoirs of Antarctic Travelers: 8 Books We’re Excited to Crack Open This December",
+   "url": "https://nautil.us/meditations-on-death-the-energy-fueling-lifes-evolution-and-memoirs-of-antarctic-travelers-8-books-were-excited-to-crack-open-this-december-1287204/",
+   "blurb": "The Nautilus monthly reading list",
+   "author": "Bob Grant",
+   "date": "2026-12-01T13:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Everyone Wants to Be an ‘Expert-Level’ Hat Person",
+   "url": "http://www.thecut.com/article/in-2026-everyone-wants-to-be-an-expert-level-hat-person.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Statement hats are an antidote to our algorithm-fuelled fashion monoculture — and the resurgence of Carolyn Bessette-style minimalism.",
+   "author": "Laura Pitcher",
+   "date": "2026-12-01T12:01:47.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Are You Someone Else’s Caveat Friend?",
+   "url": "http://www.thecut.com/article/what-is-a-caveat-friend.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Some of us require a verbal footnote when meeting new people.",
+   "author": "Madeleine Frank Reeves",
+   "date": "2026-12-01T12:00:53.000Z"
+  },
+  {
+   "source": "Aeon",
+   "title": "What was coding?",
+   "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+   "blurb": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
+   "author": "Samuel Arbesman",
+   "date": "2026-12-01T11:00:00.000Z"
   },
   {
    "source": "Literary Hub",
-   "title": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
-   "url": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/",
-   "blurb": "The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that defined so much of…",
-   "author": "Gabrielle Bellot",
-   "date": "2026-11-30T08:11:17.000Z"
+   "title": "Seven Memoirs About Living in the Coldest Place on Earth",
+   "url": "https://lithub.com/seven-memoirs-about-living-in-the-coldest-place-on-earth/",
+   "blurb": "Soon after moving to Antarctica for a low-wage contractor job, I became a volunteer tour guide in century-old explorers’ huts, where a blood-crusted hatchet leaned near a makeshift stove and the walls still reeked of burnt seal blubber.…",
+   "author": "Stephanie Krzywonos",
+   "date": "2026-12-01T09:00:02.000Z"
   },
   {
    "source": "Literary Hub",
-   "title": "Between You a River",
-   "url": "https://lithub.com/between-you-a-river/",
-   "blurb": "Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the",
+   "title": "10 Great Children’s Books You Might Have Missed in 2026",
+   "url": "https://lithub.com/10-great-childrens-books-you-might-have-missed-in-2026/",
+   "blurb": "In my house, and maybe in yours, the end of the year is always a scramble. It’s a time to finish all the things you’ve left undone, to try to remember what you’ve spent the past twelve months forgetting, and,",
+   "author": "Caroline Carlson",
+   "date": "2026-12-01T08:50:31.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Magical Girls and Short Story Stocking Stuffers: December’s Best Sci-Fi and Fantasy Books",
+   "url": "https://lithub.com/magical-girls-and-short-story-stocking-stuffers-decembers-best-sci-fi-and-fantasy-books/",
+   "blurb": "As the year winds down, here are some new SFF releases for your winter hibernation plans: a former Magical Girl is forced out of retirement; a king’s familiar saga retold by the women and mages who designed his fate; a",
+   "author": "Natalie Zutter",
+   "date": "2026-12-01T08:35:57.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Glimmers of Hope: Seven Poetry Collections You Might Have Missed This Year",
+   "url": "https://lithub.com/glimmers-of-hope-seven-poetry-collections-you-might-have-missed-this-year/",
+   "blurb": "There’s a new optimism in the air—it’s as undeniable as hopelessness was a few months ago. And though these books were all written long before the midterm elections, I can’t help but read them a bit differently, more attuned to",
+   "author": "Craig Morgan Teicher",
+   "date": "2026-12-01T08:30:48.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Zachary Mason on Writing In the Voice of AI",
+   "url": "https://lithub.com/zachary-mason-on-writing-in-the-voice-of-ai/",
+   "blurb": "Zachary Mason’s first novel, The Lost Books of the Odyssey, appealed to my longtime love of absurdist fiction. I was fascinated with Mason’s 2007 Starcherone Books version, with its pseudo preface (“I hope this new translation reflects t…",
+   "author": "Jane Ciabattari",
+   "date": "2026-12-01T08:19:40.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Colm Tóibín, Olga Tokarczuk, Kim Stanley Robinson, and more: 20 new books out today!",
+   "url": "https://lithub.com/colm-toibin-olga-tokarczuk-kim-stanley-robinson-and-more-20-new-books-out-today/",
+   "blurb": "Welcome back from a hearty holiday, everybody, and straight into December we go. While this month is most-oft dominated by retrospectives, and best-of-year lists, there are still some new releases to contend with. Today, this includes Co…",
+   "author": "Julia Hass",
+   "date": "2026-12-01T08:01:21.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Wild Aster",
+   "url": "https://lithub.com/wild-aster/",
+   "blurb": "By the winter, when all the green in the fields had gone from brown to white with snow, Ida’s stomach, always as flat as the land, was swollen enough that she needed to loosen the buckles on her belted dresses.",
    "author": "Lit Hub Excerpts",
-   "date": "2026-11-30T08:00:18.000Z"
+   "date": "2026-12-01T08:00:43.000Z"
   },
   {
    "source": "The Cut",
-   "title": "Cyber Monday Deals Are Starting Early — Here’s What to Shop",
-   "url": "http://www.thecut.com/article/best-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The best sales in every category.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-30T01:55:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "These Cyber Monday Activewear Deals Are On Now: Alo, Gymshark, Nike",
+   "title": "Ends Tonight! Cyber Monday Activewear Deals From Alo, Gymshark, Nike, and More",
    "url": "http://www.thecut.com/article/best-black-friday-cyber-monday-activewear-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "So you can get a head start on your New Year’s resolution to hit the gym.",
    "author": "Jaharia Knowles",
-   "date": "2026-11-30T01:10:00.000Z"
+   "date": "2026-12-01T02:10:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "My Favorite K-Beauty Products Are Already on Sale for Cyber Monday",
+   "title": "Cyber Monday Is Almost Over, But These Shopbop Deals Are Still Going on",
+   "url": "http://www.thecut.com/article/best-shopbop-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Something for everyone on your holiday shopping list, including yourself.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-12-01T02:02:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "62 Cyber Monday Fashion Sales That Are Still Happening: Gap, Aritzia, Madewell",
+   "url": "http://www.thecut.com/article/best-cyber-monday-fashion-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Deals on outerwear, denim, accessories, and more.",
+   "author": "Hanna Flanagan",
+   "date": "2026-12-01T01:40:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Final Hours: Shop the Quince Cyber Monday Sale Before It Ends",
+   "url": "http://www.thecut.com/article/best-quince-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Save on cozy essentials, including cashmere sweaters, slippers, and throw blankets.",
+   "author": "Hanna Flanagan",
+   "date": "2026-12-01T01:37:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Amazon’s Cyber Monday Sale Ends Tonight: Here’s What to Shop Now",
+   "url": "http://www.thecut.com/article/black-friday-cyber-monday-amazon-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Including Beats headphones, Levi’s jeans, and a Dyson Airwrap.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-12-01T01:32:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "I’m a Beauty Editor, and My Favorite K-Beauty Products Are Up to 50 Percent Off",
    "url": "http://www.thecut.com/article/black-friday-cyber-monday-k-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Deals on Skin1004, Medicube, Cosrx, and more.",
    "author": "Carol Lee",
-   "date": "2026-11-30T01:01:00.000Z"
+   "date": "2026-12-01T01:27:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "87 Beauty Gifts on Sale for Black Friday and Cyber Monday",
-   "url": "http://www.thecut.com/article/best-black-friday-beauty-gifts-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "If gift-giving was a competition, you’d win.",
-   "author": "Carol Lee",
-   "date": "2026-11-30T00:45:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Quince Black Friday and Cyber Monday Deals We’re Adding to Our Carts",
-   "url": "http://www.thecut.com/article/best-quince-black-friday-sale-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Including candles and affordable cashmere sweaters.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-30T00:19:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "113 Black Friday and Cyber Monday Fashion Deals Cut Editors Are Shopping",
-   "url": "http://www.thecut.com/article/best-black-friday-fashion-sales-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "From Aritzia, Madewell, Nordstrom, Reformation, and more.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-11-30T00:07:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "224 Best Black Friday Deals You Can Still Shop This Weekend",
-   "url": "http://www.thecut.com/article/best-black-friday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "From Amazon, Sephora, Ulta, Walmart, and more.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-29T23:56:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Almost Every Cut Beauty Closet Product Is on Sale for Cyber Monday",
-   "url": "http://www.thecut.com/article/cut-beauty-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Deals on Cut editor-loved skin care, hair care, makeup, and more.",
-   "author": "The Cut",
-   "date": "2026-11-29T21:36:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Best Cyber Monday Bedding and Home Deals",
+   "title": "55 Percent Off a Dyson Vacuum, Plus More Last-Minute Cyber Monday Home Deals",
    "url": "http://www.thecut.com/article/black-friday-cyber-monday-bedding-home-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Save on items from Wayfair, Crate & Barrel, Brooklinen, and more.",
    "author": "Chinea Rodriguez",
-   "date": "2026-11-29T20:58:00.000Z"
+   "date": "2026-12-01T01:18:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Fashion Awards Red Carpet 2026: All the Looks",
+   "url": "http://www.thecut.com/article/fashion-awards-red-carpet-2026-all-the-looks.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Celebrities braved the rain for a good cause: fashion.",
+   "author": "Sam Reed",
+   "date": "2026-12-01T01:15:06.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "All the Best Cyber Monday Deals That Are Still Happening",
+   "url": "http://www.thecut.com/article/best-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Deals on K-beauty, Apple headphones, Gap jeans, and more.",
+   "author": "Hanna Flanagan",
+   "date": "2026-12-01T01:05:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Who Unplugged Melania’s Hologram Christmas Tree?",
+   "url": "http://www.thecut.com/article/who-unplugged-melanias-christmas-tree.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "“Where did the tree go?” one child shrieked.",
+   "author": "Sam Reed",
+   "date": "2026-11-30T23:51:44.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "How Mammals Evolved Their Signature Strut",
+   "url": "https://nautil.us/how-mammals-evolved-their-signature-strut-1287196/",
+   "blurb": "Let’s take a walk back through time",
+   "author": "Jake Currie",
+   "date": "2026-11-30T23:00:00.000Z"
   },
   {
    "source": "The Cut",
@@ -146,39 +226,31 @@
    "url": "http://www.thecut.com/article/j-crew-pajamas-black-friday-cyber-monday-sale.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Get a set for yourself and your loved ones.",
    "author": "Chinea Rodriguez",
-   "date": "2026-11-29T20:44:00.000Z"
+   "date": "2026-11-30T22:57:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "Live-Tracking the Best Net-a-Porter Cyber Monday Deals",
-   "url": "http://www.thecut.com/article/best-net-a-porter-black-friday-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on Agolde, Khaite, Leset, and more luxury fashion brands.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-29T20:21:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Live-Tracking the Best Cyber Monday Tech Deals From Apple, Oura, and More",
+   "title": "The Best Cyber Monday Tech Deals to Shop Before They’re Gone",
    "url": "http://www.thecut.com/article/black-friday-cyber-monday-tech-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Save on kitchen appliances, beauty devices, headphones, iPads, and more.",
    "author": "Chinea Rodriguez",
-   "date": "2026-11-29T20:00:00.000Z"
+   "date": "2026-11-30T22:07:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "We’re Live-Tracking Amazon’s Cyber Monday Sale: These Are the Best Deals",
-   "url": "http://www.thecut.com/article/black-friday-cyber-monday-amazon-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Including Beats headphones, Levi’s jeans, and a Dyson Airwrap.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-11-29T19:50:00.000Z"
+   "title": "Medicube’s 40 Percent Off Black Friday Deal Won’t Last",
+   "url": "http://www.thecut.com/article/best-amazon-prime-day-medicube-deals.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Here’s everything you need to know about it.",
+   "author": "Hanna Flanagan",
+   "date": "2026-11-30T21:46:00.000Z"
   },
   {
-   "source": "The Cut",
-   "title": "75 Cyber Monday Deals Our Beauty Editor Is Adding to Cart",
-   "url": "http://www.thecut.com/article/black-friday-cyber-monday-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Itching to splurge on an LED mask? Right this way.",
-   "author": "Asia Milia Ware",
-   "date": "2026-11-29T19:41:00.000Z"
+   "source": "Nautilus",
+   "title": "Blue Whales at the Bottom of the Earth Are on the Road to Recovery",
+   "url": "https://nautil.us/blue-whales-at-the-bottom-of-the-earth-are-on-the-road-to-recovery-1287193/",
+   "blurb": "But it’s going to be a long haul to pre-whaling densities",
+   "author": "Devin Reese",
+   "date": "2026-11-30T21:30:00.000Z"
   },
   {
    "source": "The Cut",
@@ -186,23 +258,79 @@
    "url": "http://www.thecut.com/article/cut-fashion-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "Save on our most-worn jeans, sweaters, and accessories.",
    "author": "The Cut",
-   "date": "2026-11-29T19:10:00.000Z"
+   "date": "2026-11-30T21:19:00.000Z"
   },
   {
    "source": "The Cut",
-   "title": "These Are the Reformation Cyber Monday Deals I’d Buy as a Shopping Editor",
-   "url": "http://www.thecut.com/article/best-reformation-black-friday-cyber-monday-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Save on sweaters, holiday dresses, outerwear, and more.",
-   "author": "Hanna Flanagan",
-   "date": "2026-11-29T18:56:00.000Z"
+   "title": "A Beauty Editor’s Cyber Monday Shopping List",
+   "url": "http://www.thecut.com/article/what-to-buy-cyber-monday-beauty-editor-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "If it’s a product I’ve repurchased and it’s on sale, then it’s automatically being added to my cart.",
+   "author": "Asia Milia Ware",
+   "date": "2026-11-30T21:09:46.000Z"
   },
   {
    "source": "The Cut",
-   "title": "Amelia Dimoldenberg Takes Chicken Shop Date to Couples Therapy",
-   "url": "http://www.thecut.com/article/amelia-dimoldenberg-takes-chicken-shop-to-couples-therapy.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Dimoldenberg sat down with sex and relationship therapist Esther Perel for the final episode of her beloved web series.",
-   "author": "Sam Reed",
-   "date": "2026-11-29T16:59:11.000Z"
+   "title": "Almost Every Cut Beauty Closet Product Is on Sale for Cyber Monday",
+   "url": "http://www.thecut.com/article/cut-beauty-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Deals on Cut editor-loved skin care, hair care, makeup, and more.",
+   "author": "The Cut",
+   "date": "2026-11-30T20:57:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Where Creator Ro Brahmand Gets Her Gossip Girl–Inspired Hats",
+   "url": "http://www.thecut.com/article/where-creator-ro-brahmand-gets-her-gossip-girlinspired-hats.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Ro Brahmand shares her favorite finds and the vintage shops she can’t gatekeep.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-11-30T20:44:29.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "This Mexican Hairy Dwarf Porcupine Glows in the Dark",
+   "url": "https://nautil.us/this-mexican-hairy-dwarf-porcupine-glows-in-the-dark-1287189/",
+   "blurb": "But why?",
+   "author": "Jake Currie",
+   "date": "2026-11-30T20:30:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "How Mindfulness Can Make Monsters Out of Machiavellian Coworkers",
+   "url": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186/",
+   "blurb": "Maybe some people should be less self-aware",
+   "author": "Jake Currie",
+   "date": "2026-11-30T19:30:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "From Solving to “Digesting”: How Mathematicians Can Adapt to the Dramatic Changes AI Has Brought to Their Field",
+   "url": "https://nautil.us/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-1287177/",
+   "blurb": "The field of mathematics is at a crossroads with the popularity and widespread use of AI",
+   "author": "David Manderscheid",
+   "date": "2026-11-30T18:30:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Secrets of a Superfruit: The Açaí Genome Gets Decoded",
+   "url": "https://nautil.us/secrets-of-a-superfruit-the-acai-genome-gets-decoded-1287172/",
+   "blurb": "Investigating the little fruit’s DNA is already revealing clues to its rich color and may help define distinct terroirs for this emblem of Brazil’s bioeconomy",
+   "author": "Everton Batista",
+   "date": "2026-11-30T17:30:00.000Z"
+  },
+  {
+   "source": "The Paris Review",
+   "title": "Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles",
+   "url": "https://www.theparisreview.org/blog/2026/11/30/cazalet-chronicles-elizabeth-jane-howard-jia-tolentino/",
+   "blurb": "“Howard is perhaps my all-­time favorite purveyor of free indirect style.”",
+   "author": "Jia Tolentino",
+   "date": "2026-11-30T14:30:03.000Z"
+  },
+  {
+   "source": "Aeon",
+   "title": "Striving blind and raw",
+   "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+   "blurb": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon",
+   "author": "David Bather Woods",
+   "date": "2026-11-30T11:00:00.000Z"
   },
   {
    "source": "Nautilus",
@@ -213,92 +341,12 @@
    "date": "2026-11-29T15:00:00.000Z"
   },
   {
-   "source": "The Cut",
-   "title": "Jordon Hudson Is Still Rooting For Ex-Boyfriend Bill Belichick",
-   "url": "http://www.thecut.com/article/jordon-hudson-is-still-rooting-for-ex-bill-belichick.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Hudson was spotted at Belichick’s UNC football game on Saturday.",
-   "author": "Sam Reed",
-   "date": "2026-11-29T14:27:24.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "A New Astrological Transit Could Bring Some Shocking Breakthroughs",
-   "url": "http://www.thecut.com/article/uranus-pluto-trine-astrological-transit-meaning-predictions.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Uranus and Pluto are linking up and bringing along changes in how we communicate, think, and govern — like it or not.",
-   "author": "Aliza Kelly",
-   "date": "2026-11-28T16:00:23.000Z"
-  },
-  {
    "source": "Nautilus",
    "title": "Heat Can Kill. It Can Also Heal",
    "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
    "blurb": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing tool",
    "author": "Lina Zeldovich",
    "date": "2026-11-28T15:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Astronomers Have Found a Star System That “Should Not Exist”",
-   "url": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
-   "blurb": "A most unusual triple-star setup",
-   "author": "David Nield",
-   "date": "2026-11-28T13:00:00.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Lit Hub Weekly: November 23 – 27, 2026",
-   "url": "https://lithub.com/lit-hub-weekly-november-23-27-2026/",
-   "blurb": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of Eugene V. Debs, l…",
-   "author": "Lit Hub Daily",
-   "date": "2026-11-28T11:30:32.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "The Next Frontier for Cancer Research? Space",
-   "url": "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099/",
-   "blurb": "There may be no better environment to grow and study tumors",
-   "author": "David Nield",
-   "date": "2026-11-27T21:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "This Ancient Egyptian Curse Ritual Ended Up in a Garbage Heap",
-   "url": "https://nautil.us/this-ancient-egyptian-curse-ritual-ended-up-in-a-garbage-heap-1287114/",
-   "blurb": "Ra vs. Apophis, round infinity",
-   "author": "Jake Currie",
-   "date": "2026-11-27T19:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "How City Crows and Country Crows See the World Differently",
-   "url": "https://nautil.us/how-city-crows-and-country-crows-see-the-world-differently-1287089/",
-   "blurb": "What scares them is generally defined by where they’re from",
-   "author": "Devin Reese",
-   "date": "2026-11-27T17:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Check Out This Newly Discovered Proto-Amphibian Species That Lived 309 Million Years Ago",
-   "url": "https://nautil.us/check-out-this-newly-discovered-proto-amphibian-species-that-lived-309-million-years-ago-1287093/",
-   "blurb": "It’s older than the dinosaurs",
-   "author": "David Nield",
-   "date": "2026-11-27T16:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "The Art That Asks: How Did We Let This Happen?",
-   "url": "https://nautil.us/the-art-that-asks-how-did-we-let-this-happen-1287040/",
-   "blurb": "Photographs by Edward Burtynsky show us how climate-change art can light a path out of despair",
-   "author": "Joshua Shannon",
-   "date": "2026-11-27T15:00:00.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "How Nuclear Bomb Testing Led to the Discovery of a 100-Year-Old Fish",
-   "url": "https://nautil.us/how-nuclear-bomb-testing-led-to-the-discovery-of-a-100-year-old-fish-1287009/",
-   "blurb": "These fish had long, eventful lives",
-   "author": "Jake Currie",
-   "date": "2026-11-27T13:00:00.000Z"
   },
   {
    "source": "Aeon",
@@ -309,14 +357,6 @@
    "date": "2026-11-27T11:00:00.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "The Enormous Rodents of Prehistoric Thailand",
-   "url": "https://nautil.us/the-enormous-rodents-of-prehistoric-thailand-1287085/",
-   "blurb": "They were roughly the size of a dog",
-   "author": "Devin Reese",
-   "date": "2026-11-26T17:00:00.000Z"
-  },
-  {
    "source": "Aeon",
    "title": "The pretendian wars",
    "url": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
@@ -325,36 +365,12 @@
    "date": "2026-11-26T11:00:00.000Z"
   },
   {
-   "source": "Literary Hub",
-   "title": "What I’m thankful for, literarily.",
-   "url": "https://lithub.com/what-im-thankful-for-literarily/",
-   "blurb": "– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer who builds",
-   "author": "James Folta",
-   "date": "2026-11-25T18:54:33.000Z"
-  },
-  {
    "source": "The Paris Review",
    "title": "The Fire-Hose Style of Journalism: A Dirge for Salon",
    "url": "https://www.theparisreview.org/blog/2026/11/25/dirge-salon-fire-hose-style-of-journalism/",
    "blurb": "Salon wasn’t some programmer's hobby. It looked like a magazine, with zippy graphics and fonts. The prose was smart, stylish, amusing.",
    "author": "James Marcus",
    "date": "2026-11-25T13:00:03.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Gratitude for Gloria Steinem",
-   "url": "https://lithub.com/gratitude-for-gloria-steinem/",
-   "blurb": "Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left appearances unfulfill…",
-   "author": "Noëlle de Leeuw",
-   "date": "2026-11-25T09:00:35.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "The Radicalization of Eugene V. Debs and the Country He Radicalized in Return",
-   "url": "https://lithub.com/the-radicalization-of-eugene-v-debs-and-the-country-he-radicalized-in-return/",
-   "blurb": "On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Locomotive",
-   "author": "Shawn Gude",
-   "date": "2026-11-25T09:00:25.000Z"
   },
   {
    "source": "The Paris Review",
@@ -483,22 +499,6 @@
    "blurb": "“It is a novel about how to live, or how to be: how to be happy, how to be sad, how to fall in love, how to collapse in a heap when love doesn’t work out.”",
    "author": "Rosa Lyster",
    "date": "2026-11-11T13:00:29.000Z"
-  },
-  {
-   "source": "The Paris Review",
-   "title": "At Festival America, France’s America-Themed Literary Festival",
-   "url": "https://www.theparisreview.org/blog/2026/11/10/festival-america-literary-festival-france/",
-   "blurb": "“He reads Maurice Blanchot, and he’s got thirteen guns.”",
-   "author": "Noelle Mateer",
-   "date": "2026-11-10T13:00:28.000Z"
-  },
-  {
-   "source": "Aeon",
-   "title": "The wholehearted life",
-   "url": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
-   "blurb": "Roshi Joan Halifax is an original, generous, gritty and profound Buddhist teacher. How does she look back on her life? - by Ben Daitz Read on Aeon",
-   "author": "Ben Daitz",
-   "date": "2026-11-10T11:00:00.000Z"
   },
   {
    "source": "Orion Magazine",
