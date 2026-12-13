@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:57:54.464Z",
+ "updated": "2026-12-13T13:40:59.279Z",
  "report": [
   {
    "source": "Aeon",
@@ -24,10 +24,50 @@
   },
   {
    "source": "The Cut",
-   "count": 19
+   "count": 18
   }
  ],
  "articles": [
+  {
+   "source": "Nautilus",
+   "title": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
+   "url": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
+   "blurb": "Which begs the question: Should cardiovascular screening begin earlier in adulthood?",
+   "author": "David Gaze",
+   "date": "2026-12-13T13:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "What Zendaya, Paloma Elsesser, and True Whitaker Wore This Week",
+   "url": "http://www.thecut.com/article/what-zendaya-and-paloma-elsesser-wore-this-week.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "It’s the most wonderful time of the year — holiday-party season!",
+   "author": "Jaharia Knowles",
+   "date": "2026-12-12T15:10:20.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Inside the New Normal of AI Cyberattacks",
+   "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/",
+   "blurb": "They certainly seem like an everyday occurrence now",
+   "author": "Ahmed M. Hamza",
+   "date": "2026-12-12T15:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Gift of the Day: The Stocking Stuffer Our Beauty Expert Swears By",
+   "url": "http://www.thecut.com/article/gift-of-the-day-cnp-lip-balm.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "It’s under $20.",
+   "author": "Bianca Nieves",
+   "date": "2026-12-12T14:00:05.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Gift Edit: 12 Things We Love",
+   "url": "http://www.thecut.com/article/12-days-of-gifting-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "An editor-curated collection of gifts worth giving.",
+   "author": "Bianca Nieves",
+   "date": "2026-12-12T14:00:04.000Z"
+  },
   {
    "source": "Nautilus",
    "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
@@ -222,7 +262,7 @@
   },
   {
    "source": "The Paris Review",
-   "title": "Balzac’s “Theory of the Woman of Thirty”",
+   "title": "Balzac’s Theory of the Woman of Thirty",
    "url": "https://www.theparisreview.org/blog/2026/12/11/balzacs-women-thirty-peter-brooks/",
    "blurb": "“As a novelist, Balzac takes pleasure in being a woman.”",
    "author": "Peter Brooks",
@@ -293,60 +333,12 @@
    "date": "2026-12-10T23:00:00.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "The Genetic Secrets of the Immortal Jellyfish",
-   "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
-   "blurb": "When it gets stressed, it retreats to childhood",
-   "author": "Jake Currie",
-   "date": "2026-12-10T21:00:00.000Z"
-  },
-  {
    "source": "The Cut",
    "title": "Luigi Mangione Got Another Suit Moment",
    "url": "http://www.thecut.com/article/luigi-mangione-got-another-suit-moment.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "His team won a motion for a formal outfit but lost its double-jeopardy push.",
    "author": "Emma Childs",
    "date": "2026-12-10T20:25:25.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Mark Zuckerberg and Priscilla Chan Are Having a Fourth Baby",
-   "url": "http://www.thecut.com/article/mark-zuckerberg-priscilla-chan-having-fourth-baby.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The Meta CEO announced the news on Instagram, obviously.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-10T20:19:46.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "‘A Salad Is a Silly Hill to Die On’",
-   "url": "http://www.thecut.com/article/nanny-parents-react-nicky-hilton-lobster-salad-discourse.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Nannies and parents who employ them weigh in on the Nicky Hilton–lobster discourse.",
-   "author": "Brooke LaMantia",
-   "date": "2026-12-10T20:06:43.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "What Happens in Your Brain When You Make a Budget?",
-   "url": "https://nautil.us/what-happens-in-your-brain-when-you-make-a-budget-1287529/",
-   "blurb": "A new signature of complex reasoning in monkeys",
-   "author": "Kristen French",
-   "date": "2026-12-10T20:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "How to Achieve Zendaya’s Reptilian Highlighter at Home",
-   "url": "http://www.thecut.com/article/how-to-do-zendaya-reptilian-highlighter-at-home.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Her makeup artist, Ernesto Casillas, has revealed all.",
-   "author": "Carol Lee",
-   "date": "2026-12-10T19:48:29.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Cesar Chavez Has Been Accused of Sexually Abusing Girls Under 10",
-   "url": "http://www.thecut.com/article/cesar-chavez-was-accused-of-sexually-abusing-girls-under-10.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The late labor-reform activist is the subject of two new lawsuits.",
-   "author": "Sam Reed",
-   "date": "2026-12-10T19:09:42.000Z"
   },
   {
    "source": "Aeon",
