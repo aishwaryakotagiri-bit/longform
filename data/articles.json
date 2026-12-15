@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T14:38:35.058Z",
+ "updated": "2026-12-15T19:42:58.592Z",
  "report": [
   {
    "source": "Aeon",
-   "count": 11
+   "count": 12
   },
   {
    "source": "Literary Hub",
-   "count": 9
+   "count": 8
   },
   {
    "source": "The Paris Review",
@@ -24,10 +24,306 @@
   },
   {
    "source": "The Cut",
-   "count": 18
+   "count": 19
   }
  ],
  "articles": [
+  {
+   "source": "Nautilus",
+   "title": "Ultraprocessed Foods Aren’t Always Unhealthy",
+   "url": "https://nautil.us/ultraprocessed-foods-arent-always-unhealthy-1287636/",
+   "blurb": "If you eat a healthy plant-based diet, at least",
+   "author": "Jake Currie",
+   "date": "2026-12-15T19:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "This Time-Lapse Video Captures 30 Years of Tycho’s Supernova Remnant in Just 30 Seconds",
+   "url": "https://nautil.us/this-time-lapse-video-captures-30-years-of-tychos-supernova-remnant-in-just-30-seconds-1287631/",
+   "blurb": "Fast-forwarding through space",
+   "author": "David Nield",
+   "date": "2026-12-15T18:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Dionne Warwick Is Retiring From the Stage",
+   "url": "http://www.thecut.com/article/dionne-warwick-is-retiring-from-the-stage.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "But not from social media, thank God.",
+   "author": "Sam Reed",
+   "date": "2026-12-15T16:30:51.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "A Neuroscientist Explains Ketamine’s Curious Biochemistry",
+   "url": "https://nautil.us/a-neuroscientist-explains-ketamines-curious-biochemistry-1287625/",
+   "blurb": "Ketamine is a “dirty drug” that works on multiple targets in the brain",
+   "author": "Samantha Schwarz",
+   "date": "2026-12-15T16:30:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Here’s How Space Agencies Decide Where to Land on the Moon",
+   "url": "https://nautil.us/heres-how-space-agencies-decide-where-to-land-on-the-moon-1287617/",
+   "blurb": "The Moon is covered in ridges, craters and rocks that can make landing a spacecraft difficult",
+   "author": "Gregory Alan Snyder",
+   "date": "2026-12-15T15:30:00.000Z"
+  },
+  {
+   "source": "The Paris Review",
+   "title": "Artifice and Transcendence: Marina Abramović Plays Herself",
+   "url": "https://www.theparisreview.org/blog/2026/12/15/marina-abramovic-plays-herself/",
+   "blurb": "I moved to approach Abramović. She seemed to realize that someone was watching her. Did we make eye contact? Did something pass between us?",
+   "author": "Sara Krolewski",
+   "date": "2026-12-15T15:00:39.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Don’t Expect to See Charlie in the Girls Reboot",
+   "url": "http://www.thecut.com/article/christopher-abbott-charlie-girls-reboot.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Christopher Abbott says he hasn’t been asked back.",
+   "author": "Olivia Craighead",
+   "date": "2026-12-15T14:23:57.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Baddie Behind the DJ Booth",
+   "url": "http://www.thecut.com/article/vtss-dj-martyna-maja-music-interview.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "VTSS — a.k.a. musician-actor-model Martyna Maja — is a globe-trotting DJ known for her killer looks.",
+   "author": "Cat Zhang",
+   "date": "2026-12-15T13:00:37.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "17 Affordable Gifts You Can Find at the Drugstore",
+   "url": "http://www.thecut.com/article/the-best-drugstore-gifts-of-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Procrastinators on a budget, this one’s for you.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-12-15T13:00:37.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Finding My Toddler Something to Watch",
+   "url": "http://www.thecut.com/article/searching-for-best-tv-shows-for-toddler-to-watch.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "For a week, I consumed only kids’ shows I hoped wouldn’t rot my daughter’s brain.",
+   "author": "Jason Diamond",
+   "date": "2026-12-15T12:00:47.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "‘Thou Shalt Not Wear Red’",
+   "url": "http://www.thecut.com/article/dress-code-mood-board-wedding-party-absurdity-2026-trend.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Dress-code mood boards have become prescriptive, costly, and, for some guests, a specific form of torture.",
+   "author": "Emma Childs",
+   "date": "2026-12-15T12:00:47.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Best Last-Minute Gifts That Will Arrive on Time",
+   "url": "http://www.thecut.com/article/last-minute-holiday-gifts.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Picks from Amazon, Sephora, Quince, and more.",
+   "author": "Chinea Rodriguez",
+   "date": "2026-12-15T12:00:47.000Z"
+  },
+  {
+   "source": "Aeon",
+   "title": "Structural limits",
+   "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "blurb": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
+   "author": "Gregor Greslehner",
+   "date": "2026-12-15T11:00:00.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "The 34 Best (Old) Books We Read in 2026",
+   "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+   "blurb": "At the end of the year, everyone still writing about books on the internet can’t help but round up their favorites of the year. It’s tradition, after all. Of course, we are not immune, but here at Literary Hub, we",
+   "author": "Emily Temple",
+   "date": "2026-12-15T09:00:00.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "The Best Reviewed Nonfiction of 2026",
+   "url": "https://lithub.com/the-best-reviewed-nonfiction-of-2026/",
+   "blurb": "After enjoying a boom during the pandemic, the nonfiction market is now in a multi-year slump–we are now in a full nonfiction sales crisis. There are even reports that publishers are beginning to shy away from the category in general,",
+   "author": "Book Marks",
+   "date": "2026-12-15T08:55:43.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "The Bible is Already Queer",
+   "url": "https://lithub.com/the-bible-is-already-queer/",
+   "blurb": "I grew up hearing stories from the Bible: Noah’s ark, Moses leading the Israelites out of slavery, the Tower of Babel, the life and death of Jesus, and of course the stories of creation. The way creation was taught to",
+   "author": "Brian G. Murphy and Shannon T.L. Kearns",
+   "date": "2026-12-15T08:50:24.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "The Primal Fantasy of the Shapeshifter",
+   "url": "https://lithub.com/the-primal-fantasy-of-the-shapeshifter/",
+   "blurb": "As night falls, a desperate figure cowers in the forest, terrified and yet excited as he ponders what is about to unfold. The Moon rises full and round over the forest, and he is caught in its ghostly luminescence. That",
+   "author": "John B. Kachuba",
+   "date": "2026-12-15T08:40:26.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Tareq Baconi on Imagining Palestinian Liberation",
+   "url": "https://lithub.com/tareq-baconi-on-imagining-palestinian-liberation/",
+   "blurb": "If some writers find ways to settle into the same problem in book after book over a lifetime, others turn themselves inside out every few years, so impatient with the answers and even the questions that they have posed to",
+   "author": "Ben Ehrenreich",
+   "date": "2026-12-15T08:30:34.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "On the Importance of Survivor-Centered Approaches to Fight Gender-Based Violence",
+   "url": "https://lithub.com/on-the-importance-of-survivor-centered-approaches-to-fight-gender-based-violence/",
+   "blurb": "In 2012, I met Clara, a small, sturdy woman with a warm, self-effacing smile. I was a young attorney at a legal organization in Chicago, where she had come to seek help bringing a lawsuit against her employer. She worked",
+   "author": "Sheerine Alemzadeh",
+   "date": "2026-12-15T08:20:43.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "This is How Far Mosquitoes Can Travel to Drink Your Blood",
+   "url": "https://nautil.us/this-is-how-far-mosquitoes-can-travel-to-drink-your-blood-1287613/",
+   "blurb": "It’s got important implications for the control of West Nile Virus",
+   "author": "Jake Currie",
+   "date": "2026-12-14T23:30:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "NASA’s Europa Clipper Probe Captures New Looks at Earth That We Rarely See",
+   "url": "https://nautil.us/nasas-europa-clipper-probe-captures-new-looks-at-earth-that-we-rarely-see-1287607/",
+   "blurb": "An unconventional photo session",
+   "author": "David Nield",
+   "date": "2026-12-14T22:30:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "How This Artist’s Caribbean Roots Helped Shape Her Eye for Beauty",
+   "url": "http://www.thecut.com/article/this-artists-caribbean-roots-shaped-her-eye-for-beauty.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Naima Bremer discusses her inspirations behind her signature glam.",
+   "author": "Asia Milia Ware",
+   "date": "2026-12-14T22:26:46.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Best Gifts Under $100 That’ll Arrive on Time",
+   "url": "http://www.thecut.com/article/best-gift-ideas-under-100.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Because yes, you still have a few days to shop.",
+   "author": "Yusra Siddiqui",
+   "date": "2026-12-14T22:06:50.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "New Short-Armed Dinosaur is Rewriting What We Know About the Evolution of Birds",
+   "url": "https://nautil.us/new-short-armed-dinosaur-is-rewriting-what-we-know-about-the-evolution-of-birds-1287603/",
+   "blurb": "It’s a more convoluted path than we thought",
+   "author": "Jake Currie",
+   "date": "2026-12-14T21:30:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Shark’s Travel-Size Hair Dryer Is Probably Better Than Your Normal One",
+   "url": "http://www.thecut.com/article/shark-beauty-jet-global-dryer-and-styler-review.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "I used to leave my hair dryers at home because they took up too much space in my carry-on. Now I have no excuse.",
+   "author": "Carol Lee",
+   "date": "2026-12-14T21:16:23.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Aaron Taylor-Johnson Should Keep Some Things Private",
+   "url": "http://www.thecut.com/article/aaron-taylor-johnson-werwulf-nudity.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "The actor told a whole story about his scrotum on Jimmy Kimmel Live!",
+   "author": "Olivia Craighead",
+   "date": "2026-12-14T21:16:18.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Reasons for Optimism from an AI Doomer",
+   "url": "https://nautil.us/reasons-for-optimism-from-an-ai-doomer-1287598/",
+   "blurb": "Doom Debates’ host says we’re in a narrow window where we can still avert apocalypse",
+   "author": "Kristen French",
+   "date": "2026-12-14T20:30:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Jonathan Anderson’s Art Collection (and Clothing) Lands in Soho",
+   "url": "http://www.thecut.com/article/jonathan-andersons-art-collection-lands-in-soho.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "The first JW Anderson store in New York is officially open.",
+   "author": "Samuel Hine",
+   "date": "2026-12-14T19:48:53.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Scientists Use Movie Magic to Create Mesmerizing Videos of the Beating Heart",
+   "url": "https://nautil.us/scientists-use-movie-magic-to-create-mesmerizing-videos-of-the-beating-heart-1287594/",
+   "blurb": "The visualizations are part of the the largest investigation into how hearts beat to date",
+   "author": "Jake Currie",
+   "date": "2026-12-14T19:30:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Nancy Pelosi Is Putting the Shreds of Trump’s Speech on Display",
+   "url": "http://www.thecut.com/article/nancy-pelosi-will-display-the-shreds-of-trump-speech.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Apparently she held onto them to remind people of his lies.",
+   "author": "Sam Reed",
+   "date": "2026-12-14T19:13:17.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Ultimate Guide to Holiday-Season Cocktail Attire",
+   "url": "http://www.thecut.com/article/holiday-party-cocktail-attire-for-women.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Festive dresses, sparkly skirts, and all the blingy accessories you need to look party ready.",
+   "author": "Hanna Flanagan",
+   "date": "2026-12-14T18:58:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "What We Know About the Jacky Liang Murder Suspects",
+   "url": "http://www.thecut.com/article/what-we-know-about-jacky-liang-murder-suspects.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "A 13-year-old, 15-year-old, and 17-year-old have been arrested in connection to the killing of a Chinese immigrant on the subway last month.",
+   "author": "Olivia Craighead",
+   "date": "2026-12-14T18:40:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Kathy Hilton Isn’t Mad About the Lobster Salad",
+   "url": "http://www.thecut.com/article/kathy-hilton-isnt-mad-about-the-lobster-salad.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "In fact, all this discourse has her in the mood for seafood.",
+   "author": "Grace Klara Marshall",
+   "date": "2026-12-14T18:19:59.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Ivanka Trump Does Not Want That Job",
+   "url": "http://www.thecut.com/article/ivanka-trump-rejected-job-offer.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "She rejected her dad’s open-ended ambassadorship offer on X.",
+   "author": "Sam Reed",
+   "date": "2026-12-14T17:58:08.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Rosie O’Donnell Is Back in America",
+   "url": "http://www.thecut.com/article/rosie-odonnell-moved-back-america.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "After a brief Trump-inspired move to Ireland, the comedian says she’s “staying” in New York.",
+   "author": "Olivia Craighead",
+   "date": "2026-12-14T16:31:38.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Russell Brand’s Wife Says She’s Not His ‘Mouthpiece’",
+   "url": "http://www.thecut.com/article/russell-brands-wife-laura-says-shes-not-his-mouthpiece.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "‘That is not true and it is offensive to suggest it.’",
+   "author": "Grace Klara Marshall",
+   "date": "2026-12-14T16:29:14.000Z"
+  },
+  {
+   "source": "The Paris Review",
+   "title": "You Can See Everything and the Single, Catastrophic Lie",
+   "url": "https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/",
+   "blurb": "“I’ve always been fascinated by those who are famous for a single cataclysmic lie. I could never kill Nicole. I did not have sexual relations with that woman”",
+   "author": "Paul Thompson",
+   "date": "2026-12-14T15:00:22.000Z"
+  },
   {
    "source": "Nautilus",
    "title": "More Than 2 Million Camera-Trap Images Reveal Just How Rare This Bush Dog Is",
@@ -35,14 +331,6 @@
    "blurb": "Blink and you’ll miss it",
    "author": "David Nield",
    "date": "2026-12-14T13:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Parenting My Teen While Sober",
-   "url": "http://www.thecut.com/article/parenting-teens-sobriety.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "At 14, I was already getting blackout drunk. How do I keep my daughter from going down the same path?",
-   "author": "Molly Rosen",
-   "date": "2026-12-14T12:00:19.000Z"
   },
   {
    "source": "Aeon",
@@ -69,276 +357,12 @@
    "date": "2026-12-14T08:58:39.000Z"
   },
   {
-   "source": "Literary Hub",
-   "title": "What Dr. Seuss’s the Grinch Tells Us About the Meaning of Christmas",
-   "url": "https://lithub.com/what-dr-seusss-the-grinch-tells-us-about-the-meaning-of-christmas/",
-   "blurb": "It was December 26th, Theodor Seuss Geisel told Redbook magazine. “Something had gone wrong with Christmas, I realized, or more likely with me.” You know the feeling: a holiday hangover, a prime condition for the Grinch’s “WONDERFUL, AWF…",
-   "author": "Brian Goedde",
-   "date": "2026-12-14T08:50:30.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "How the Food of the Philippines Helped Me Write My Novel",
-   "url": "https://lithub.com/how-the-food-of-the-philippines-helped-me-write-my-novel/",
-   "blurb": "Siopao: a steamed bun, made with leavened wheat dough containing sweet or savory fillings, eaten by hand. It started in a 7-Eleven in the heart of Manila. It was a late August evening in 2022, and we had arrived in",
-   "author": "Kimberly Garza",
-   "date": "2026-12-14T08:45:43.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Interview With a Bookstore: Athenaeum Boekhandel",
-   "url": "https://lithub.com/interview-with-a-bookstore-athenaeum-boekhandel/",
-   "blurb": "Located in the center of Amsterdam, Athenaeum Boekhandel is known for its sprawling layout and wide selection of books. * What’s your favorite section of the store? Our entrance! It’s a light place, because of the high windows, it has",
-   "author": "Interview with a Bookstore",
-   "date": "2026-12-14T08:35:41.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "This Week in Literary History: Norman Mailer Headbutts Gore Vidal at The Dick Cavett Show",
-   "url": "https://lithub.com/this-week-in-literary-history-norman-mailer-headbutts-gore-vidal-at-the-dick-cavett-show/",
-   "blurb": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. It’s one of the most notorious literary dust-ups of all time: When Norman Mailer head-butted burnmaster Gore Vidal backstage before appearing with him on the Dece…",
-   "author": "Literary Hub",
-   "date": "2026-12-14T08:15:36.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Four Poems by Colin Drohan",
-   "url": "https://lithub.com/four-poems-by-colin-drohan/",
-   "blurb": "Solastalgia some real enormous earth worms on the ground today I sit at the pond to feel I am fulfilling an assigned task the loneliest whale in the world is a blue it feels too easy it is difficult for",
-   "author": "Colin Drohan",
-   "date": "2026-12-14T08:10:48.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "J.K. Rowling Is Skipping the Harry Potter Red Carpet Due to ‘Family Stuff’",
-   "url": "http://www.thecut.com/article/j-k-rowling-is-skipping-the-harry-potter-red-carpet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Rowling will miss the world premiere of the new Harry Potter TV show due to “family stuff.”",
-   "author": "Sam Reed",
-   "date": "2026-12-13T19:39:28.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Lindsay Lohan’s Lobster Dinner Was Pure Coincidence",
-   "url": "http://www.thecut.com/article/lindsay-lohan-wasnt-shading-nicky-hilton-with-lobster-video.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Lohan was accused of shading Nicky Hilton after cooking lobster for her husband.",
-   "author": "Sam Reed",
-   "date": "2026-12-13T17:20:39.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
-   "url": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
-   "blurb": "Which begs the question: Should cardiovascular screening begin earlier in adulthood?",
-   "author": "David Gaze",
-   "date": "2026-12-13T13:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "What Zendaya, Paloma Elsesser, and True Whitaker Wore This Week",
-   "url": "http://www.thecut.com/article/what-zendaya-and-paloma-elsesser-wore-this-week.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "It’s the most wonderful time of the year — holiday-party season!",
-   "author": "Jaharia Knowles",
-   "date": "2026-12-12T15:10:20.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Inside the New Normal of AI Cyberattacks",
-   "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/",
-   "blurb": "They certainly seem like an everyday occurrence now",
-   "author": "Ahmed M. Hamza",
-   "date": "2026-12-12T15:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Gift of the Day: The Stocking Stuffer Our Beauty Expert Swears By",
-   "url": "http://www.thecut.com/article/gift-of-the-day-cnp-lip-balm.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "It’s under $20.",
-   "author": "Bianca Nieves",
-   "date": "2026-12-12T14:00:05.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Gift Edit: 12 Things We Love",
-   "url": "http://www.thecut.com/article/12-days-of-gifting-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "An editor-curated collection of gifts worth giving.",
-   "author": "Bianca Nieves",
-   "date": "2026-12-12T14:00:04.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
-   "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
-   "blurb": "Or does evolution provide other clues?",
-   "author": "Peter Vickers",
-   "date": "2026-12-12T13:00:00.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Lit Hub Weekly: December 7 – 11, 2026",
-   "url": "https://lithub.com/lit-hub-weekly-december-7-11-2026/",
-   "blurb": "This was a great year for reading! These are the 42 books we loved most in 2026. | Lit Hub Who needs ASMR to fall asleep when you can listen to dead poets instead? | Lit Hub Craft These 100",
-   "author": "Lit Hub Daily",
-   "date": "2026-12-12T11:30:03.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The 9 Most-Read ‘Sex Diaries’ of 2026",
-   "url": "http://www.thecut.com/article/best-sex-diaries-of-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "A look back at some of this year’s wildest, strangest, hottest stories from anonymous strangers.",
-   "author": "Alyssa Shelasky",
-   "date": "2026-12-12T00:00:47.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Some Deer Tails Glow in the Dark",
-   "url": "https://nautil.us/some-deer-tails-glow-in-the-dark-1287582/",
-   "blurb": "But why?",
-   "author": "Jake Currie",
-   "date": "2026-12-11T23:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Gotye Is Suing Doechii Over ‘Anxiety’",
-   "url": "http://www.thecut.com/article/gotye-is-suing-doechii-for-sampling-anxiety.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "He claims he didn’t agree to the sample of “Somebody That I Used to Know” and hasn’t gotten “a single dollar” from the hit’s success.",
-   "author": "Jaharia Knowles",
-   "date": "2026-12-11T22:34:06.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Best Holiday Gifts From Quince That’ll Arrive on Time",
-   "url": "http://www.thecut.com/article/best-quince-gifts.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "And won’t break the bank.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-12-11T22:06:49.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Spinosaurs Engaged in Fierce Face-Biting Battles",
-   "url": "https://nautil.us/spinosaurs-engaged-in-fierce-face-biting-battles-1287554/",
-   "blurb": "A jawbone offers clues to spinosaur-on-spinosaur violence",
-   "author": "Jake Currie",
-   "date": "2026-12-11T21:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Alex Mill Sweaters, $9 Slippers, and 43 More Excellent Deals",
-   "url": "http://www.thecut.com/article/sale-merrell-disney-glossier.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Including gifts for kids, puffer jackets from rhe North Face, and Shark’s facial-depuffing tool.",
-   "author": "Sam Daly",
-   "date": "2026-12-11T20:30:59.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "A Look at Yo-Yo Dieting at the Molecular Level",
-   "url": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551/",
-   "blurb": "The fat cells of people who lose and regain weight may be different",
-   "author": "Jake Currie",
-   "date": "2026-12-11T19:00:00.000Z"
-  },
-  {
-   "source": "Literary Hub",
-   "title": "Ho, ho, ho…ckey! We’re getting a Heated Rivalry Christmas movie.",
-   "url": "https://lithub.com/ho-ho-ho-ckey-were-getting-a-heated-rivalry-christmas-movie/",
-   "blurb": "All ye horny hockey jocks, looks like Santa’s heard your prayers. Heated Rivalry, the seismic franchise about star-crossed players whose competitive chemistry rises off the ice, is getting a Christmas movie. Don’t hit the penalty box jus…",
-   "author": "Brittany Allen",
-   "date": "2026-12-11T18:57:54.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "The Scent-Obsessed Gift Guide",
-   "url": "http://www.thecut.com/article/the-scent-obsessed-gift-guide.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Luxurious body lotion, fragrances, aromatic candles, and more ideas for the olfactory adept.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-12-11T18:28:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Layla Taylor Has ‘Ended Things’ With Her Girlfriend",
-   "url": "http://www.thecut.com/article/slomw-layla-taylor-ended-things-girlfriend.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The SLOMW star had been dating Kelsie Chesser since February.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-11T18:15:35.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Highlights From The Cut’s ‘How I Get It Done’ Panel With Natural Cycles",
-   "url": "http://www.thecut.com/article/recap-the-cuts-how-i-get-it-done-panel-with-jessel-taank.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "“My kids’ nanny is literally my only reason for being able to do what I do.”",
-   "author": "Jaharia Knowles",
-   "date": "2026-12-11T17:11:47.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Nicola Brognano Is Bridging the Gap Between Generations",
-   "url": "http://www.thecut.com/article/nicola-brognano-is-bridging-the-gap-between-generations.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "7 for All Mankind’s creative director is reviving the 2000s denim brand for a new woman.",
-   "author": "Chinea Rodriguez",
-   "date": "2026-12-11T17:02:03.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Humming of Offshore Wind Turbines Boosts Ocean Food Supply",
-   "url": "https://nautil.us/humming-of-offshore-wind-turbines-boosts-ocean-food-supply-1287544/",
-   "blurb": "But do the ecological pros outweigh the cons?",
-   "author": "Devin Reese",
-   "date": "2026-12-11T17:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Zaire Wade Has Been Charged With Attempted Murder",
-   "url": "http://www.thecut.com/article/zaire-wade-was-charged-with-attempted-murder.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The 24-year-old son of NBA star Dwyane Wade was also indicted on felony animal cruelty and a misdemeanor count of exhibiting a firearm.",
-   "author": "Bindu Bansinath",
-   "date": "2026-12-11T16:46:33.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Billie Lourd Is Pregnant",
-   "url": "http://www.thecut.com/article/billie-lourd-is-pregnant.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The actress was cradling her bump at the Artificial premiere Thursday.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-11T16:05:35.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Janet Jackson Is Defending Justin Timberlake Again",
-   "url": "http://www.thecut.com/article/janet-jackson-defending-justin-timberlake-again.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "She thinks he was “treated unfairly” after their infamous Super Bowl mishap.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-11T15:03:58.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Two New Bizarre Species of Crocodilians Discovered in Idaho",
-   "url": "https://nautil.us/two-new-bizarre-species-of-crocodilians-discovered-in-idaho-1287541/",
-   "blurb": "One of them is named after a band",
-   "author": "Jake Currie",
-   "date": "2026-12-11T15:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Gift of the Day: The E-reader Bookworms Will Love",
-   "url": "http://www.thecut.com/article/gift-of-the-day-amazon-kindle.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Nothing will ever beat reading a physical book, but this is a close second.",
-   "author": "Bianca Nieves",
-   "date": "2026-12-11T14:00:50.000Z"
-  },
-  {
    "source": "The Paris Review",
    "title": "Balzac’s Theory of the Woman of Thirty",
    "url": "https://www.theparisreview.org/blog/2026/12/11/balzacs-women-thirty-peter-brooks/",
    "blurb": "“As a novelist, Balzac takes pleasure in being a woman.”",
    "author": "Peter Brooks",
    "date": "2026-12-11T13:00:25.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Here’s What Solar Wind Sounds Like",
-   "url": "https://nautil.us/heres-what-solar-wind-sounds-like-1287547/",
-   "blurb": "An eerie echo fills the void",
-   "author": "David Nield",
-   "date": "2026-12-11T13:00:00.000Z"
   },
   {
    "source": "Aeon",
@@ -475,22 +499,6 @@
    "blurb": "“In 2026, I noticed people discussing my poem on X. Pangram had identified it as 100 percent AI-generated.”",
    "author": "Tao Lin",
    "date": "2026-11-24T13:00:15.000Z"
-  },
-  {
-   "source": "The Paris Review",
-   "title": "Gurdjieff in the Golden State: The Mystic Haunting Joy Williams’s Fiction",
-   "url": "https://www.theparisreview.org/blog/2026/11/23/gurdjieff-golden-state-joy-williams-fiction/",
-   "blurb": "“George Ivanovich Gurdjieff had—for me at least—everything to do with a small, neglected corner in the short fiction of Joy Williams.”",
-   "author": "Drew Dickerson",
-   "date": "2026-11-23T13:00:08.000Z"
-  },
-  {
-   "source": "The Paris Review",
-   "title": "Decency and Tradition: Colm Tóibín on Thomas Mann and Fatherland",
-   "url": "https://www.theparisreview.org/blog/2026/11/20/fatherland-colm-toibin-on-thomas-mann/",
-   "blurb": "Mann was a luftmensch of a patriarch, impassively observing his own drift through time in the moments when he was not absorbed by his craft.",
-   "author": "Andrew Marzoni",
-   "date": "2026-11-20T13:00:45.000Z"
   },
   {
    "source": "Orion Magazine",
