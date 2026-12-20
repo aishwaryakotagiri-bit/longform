@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:31:21.657Z",
+ "updated": "2026-12-20T05:26:15.391Z",
  "report": [
   {
    "source": "Aeon",
@@ -7,7 +7,7 @@
   },
   {
    "source": "Literary Hub",
-   "count": 8
+   "count": 9
   },
   {
    "source": "The Paris Review",
@@ -28,6 +28,38 @@
   }
  ],
  "articles": [
+  {
+   "source": "Nautilus",
+   "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+   "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+   "blurb": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies and more",
+   "author": "Priyanka Runwal",
+   "date": "2026-12-19T15:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "A Woman Buried in France 23,000 Years Ago Carried Siberian DNA",
+   "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
+   "blurb": "It reveals long-distance contacts during the ice age",
+   "author": "William Banks",
+   "date": "2026-12-19T13:00:00.000Z"
+  },
+  {
+   "source": "Literary Hub",
+   "title": "Lit Hub Weekly: December 14 – 18, 2026",
+   "url": "https://lithub.com/lit-hub-weekly-december-14-18-2026/",
+   "blurb": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+   "author": "Lit Hub Daily",
+   "date": "2026-12-19T11:30:50.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The 10 Most-Read Brooding Columns in 2026",
+   "url": "http://www.thecut.com/article/best-brooding-columns-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "The stories from Kathryn Jezer-Morton’s series on parenting that most captured Cut readers’ attention this year.",
+   "author": "Kathryn Jezer-Morton",
+   "date": "2026-12-19T11:00:03.000Z"
+  },
   {
    "source": "The Cut",
    "title": "The Best Holiday ‘Sex Diaries’ of All Time",
@@ -293,14 +325,6 @@
    "date": "2026-12-17T20:05:54.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "Stone Tools Point to Stalled Human Migration Out of Africa",
-   "url": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708/",
-   "blurb": "100,000 years ago an advantageous climate window proved to be too narrow",
-   "author": "Jake Currie",
-   "date": "2026-12-17T20:00:00.000Z"
-  },
-  {
    "source": "The Cut",
    "title": "Would You Run 26.2 Miles in an Ikea?",
    "url": "http://www.thecut.com/article/would-you-run-26-miles-in-an-ikea.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
@@ -317,28 +341,12 @@
    "date": "2026-12-17T19:14:39.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
-   "url": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703/",
-   "blurb": "From a time when stars were made differently",
-   "author": "David Nield",
-   "date": "2026-12-17T19:00:00.000Z"
-  },
-  {
    "source": "The Cut",
    "title": "Gotye Is Suing Doechii Over ‘Anxiety’",
    "url": "http://www.thecut.com/article/gotye-is-suing-doechii-for-sampling-anxiety.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
    "blurb": "He claims he didn’t agree to the sample of “Somebody That I Used to Know” and hasn’t gotten “a single dollar” from the hit’s success.",
    "author": "Jaharia Knowles",
    "date": "2026-12-17T17:30:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "What It’s Really Like Inside Debtors Anonymous",
-   "url": "http://www.thecut.com/article/what-its-like-inside-debtors-anonymous.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "“I had 26 credit cards maxed out. I’m alive because of this program.”",
-   "author": "Charlotte Cowles",
-   "date": "2026-12-17T17:00:53.000Z"
   },
   {
    "source": "Aeon",
