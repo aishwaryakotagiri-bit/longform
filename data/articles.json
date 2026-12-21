@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:26:15.391Z",
+ "updated": "2026-12-21T05:59:03.778Z",
  "report": [
   {
    "source": "Aeon",
@@ -24,10 +24,42 @@
   },
   {
    "source": "The Cut",
-   "count": 19
+   "count": 17
   }
  ],
  "articles": [
+  {
+   "source": "The Cut",
+   "title": "Kat Dennings Said She Was Body Shamed for ‘Thunderous’ Upper Arms",
+   "url": "http://www.thecut.com/article/kat-dennings-said-she-was-body-shamed-for-thunderous-arms.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Dennings said a studio employee critiqued her body while she was being fitted for her “Nick and Norah’s Infinite Playlist” costume.",
+   "author": "Sam Reed",
+   "date": "2026-12-20T20:05:13.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Wales Family’s Christmas Card Just Dropped",
+   "url": "http://www.thecut.com/article/the-wales-family-christmas-card-just-dropped.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "The whole gang got together to chop down a Christmas tree.",
+   "author": "Sam Reed",
+   "date": "2026-12-20T17:31:12.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "In-Car Font Choice Can Affect Response Time",
+   "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774/",
+   "blurb": "A lot of thought goes into into in-car notifications",
+   "author": "Jake Currie",
+   "date": "2026-12-20T15:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+   "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+   "blurb": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in record time",
+   "author": "Rachel Brazil",
+   "date": "2026-12-20T13:00:00.000Z"
+  },
   {
    "source": "Nautilus",
    "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
@@ -285,14 +317,6 @@
    "date": "2026-12-18T08:20:48.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
-   "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
-   "blurb": "Science refutes what Spinal Tap might suggest",
-   "author": "Kristen French",
-   "date": "2026-12-17T23:00:00.000Z"
-  },
-  {
    "source": "The Cut",
    "title": "Mark Zuckerberg’s Baby Is Here",
    "url": "http://www.thecut.com/article/mark-zuckerberg-and-priscilla-chan-had-their-fourth-baby.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
@@ -301,52 +325,12 @@
    "date": "2026-12-17T22:22:37.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "Will GLP-1s Help Reduce Emissions?",
-   "url": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
-   "blurb": "A new study finds mixed results",
-   "author": "Jake Currie",
-   "date": "2026-12-17T22:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Jennette McCurdy Is Married",
-   "url": "http://www.thecut.com/article/jennette-mccurdy-is-married.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The author and former child star has been with her now husband, Ari Katcher, for nearly ten years.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-17T21:00:05.000Z"
-  },
-  {
    "source": "Literary Hub",
    "title": "These were the most popular books at the New York Public Library this year.",
    "url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/",
    "blurb": "Those handsome hockey hunks took over NYC’s reading life in 2026, according to the end of year data released by the city’s public library systems—Queens, Brooklyn, and Manhattan—which have just published their top ten most popular books.…",
    "author": "James Folta",
    "date": "2026-12-17T20:05:54.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Would You Run 26.2 Miles in an Ikea?",
-   "url": "http://www.thecut.com/article/would-you-run-26-miles-in-an-ikea.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "The reward is meatballs.",
-   "author": "Sam Reed",
-   "date": "2026-12-17T19:44:05.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Have You Heard About the H3 Podcast Cheating Scandal?",
-   "url": "http://www.thecut.com/article/h3-podcast-cheating-scandal-ethan-klein-tamara-joseph.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "One of YouTube’s most popular streams has imploded after a host’s affair with a staffer.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-17T19:14:39.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Gotye Is Suing Doechii Over ‘Anxiety’",
-   "url": "http://www.thecut.com/article/gotye-is-suing-doechii-for-sampling-anxiety.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "He claims he didn’t agree to the sample of “Somebody That I Used to Know” and hasn’t gotten “a single dollar” from the hit’s success.",
-   "author": "Jaharia Knowles",
-   "date": "2026-12-17T17:30:00.000Z"
   },
   {
    "source": "Aeon",
