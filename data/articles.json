@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:30:28.138Z",
+ "updated": "2026-12-25T06:38:52.183Z",
  "report": [
   {
    "source": "Aeon",
@@ -24,10 +24,74 @@
   },
   {
    "source": "The Cut",
-   "count": 19
+   "count": 18
   }
  ],
  "articles": [
+  {
+   "source": "Nautilus",
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+   "blurb": "“It’s been very AI-light for us”",
+   "author": "Kristen French",
+   "date": "2026-12-24T20:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
+   "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906/",
+   "blurb": "They paint the ultimate portrait in flexible evolution",
+   "author": "Devin Reese",
+   "date": "2026-12-24T19:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "These Are the Best Nature Photos of 2026",
+   "url": "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892/",
+   "blurb": "Nothing ever beats natural beauty",
+   "author": "David Nield",
+   "date": "2026-12-24T17:00:00.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Poison for Christmas",
+   "url": "http://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Squishy toys keep sending kids to the hospital.",
+   "author": "Erica Schwiegershausen",
+   "date": "2026-12-24T14:00:31.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "Why You Should Go on a ‘Money Date’",
+   "url": "http://www.thecut.com/article/improving-finances-money-date-advice.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "It’s one simple thing you can do to improve your finances in the New Year.",
+   "author": "Charlotte Cowles",
+   "date": "2026-12-24T13:00:06.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "The Year Quiet Luxury Came for Our Boobs",
+   "url": "http://www.thecut.com/article/skinny-bbl-ballerina-boob-job-the-year-in-plastic-surgery.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "Surgeries are getting smaller than they’ve ever been, and they have new names to accompany them.",
+   "author": "Asia Milia Ware",
+   "date": "2026-12-24T12:00:40.000Z"
+  },
+  {
+   "source": "The Cut",
+   "title": "No, Your Kids Don’t Need to Make New Year’s Resolutions",
+   "url": "http://www.thecut.com/article/why-your-kids-dont-need-to-make-new-years-resolutions.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+   "blurb": "We shouldn’t push our children to fall prey to the same hustle culture and optimization obsession we did.",
+   "author": "Amil Niazi",
+   "date": "2026-12-24T12:00:40.000Z"
+  },
+  {
+   "source": "Aeon",
+   "title": "What is a non-foolish risk?",
+   "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+   "blurb": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
+   "author": "Duncan Pritchard",
+   "date": "2026-12-24T11:00:00.000Z"
+  },
   {
    "source": "Nautilus",
    "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
@@ -237,70 +301,6 @@
    "date": "2026-12-22T19:00:00.000Z"
   },
   {
-   "source": "The Cut",
-   "title": "‘Help! My Boss Wants Me to Be Available During My Days Off.’",
-   "url": "http://www.thecut.com/article/ask-a-boss-available-while-on-pto.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "In most jobs, it’s understood that while you’re on vacation, you’re off of work. It’s worth going back to your boss to clarify her expectations.",
-   "author": "Alison Green",
-   "date": "2026-12-22T18:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Looks Like Jay-Z’s Super Bowl Will Be a Family Affair",
-   "url": "http://www.thecut.com/article/will-jay-zs-family-perform-at-the-super-bowl.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Nine-year-old Rumi Carter is already helping her dad promote the show.",
-   "author": "Sam Reed",
-   "date": "2026-12-22T17:36:19.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Lauren Boebert Wasted No Time Launching a Cameo",
-   "url": "http://www.thecut.com/article/lauren-boebert-quit-congress-cameo-account.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "After resigning from the House of Representatives, the former politician immediately started charging $303 for personalized videos.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-22T17:18:41.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Unlocking the Secrets of the Smallest Grains of Sand",
-   "url": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
-   "blurb": "You might not look at sand the same way again",
-   "author": "Jake Currie",
-   "date": "2026-12-22T17:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Britney Spears Wants Us to ‘Leave Justin Alone’",
-   "url": "http://www.thecut.com/article/britney-spears-wants-us-to-leave-justin-timberlake-alone.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "After Justin Timberlake said that Spears had “weaponized” her abortion against him in her memoir, the singer is sticking up for her ex-boyfriend.",
-   "author": "Olivia Craighead",
-   "date": "2026-12-22T15:04:50.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System",
-   "url": "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816/",
-   "blurb": "It’s the heliosphere’s world, we’re just living in it",
-   "author": "David Nield",
-   "date": "2026-12-22T15:00:00.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Do You Want to Smell Like a Bowl of Meat Soup?",
-   "url": "http://www.thecut.com/article/dauphinette-bone-broth-perfume-fragrance-review.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "Fashion brand Dauphinette has cooked up one of the most surprising scents of the year based on bone broth.",
-   "author": "April Long",
-   "date": "2026-12-22T14:05:53.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "Measles Misinformation Through the Ages",
-   "url": "https://nautil.us/measles-misinformation-through-the-ages-1287787/",
-   "blurb": "RFK Jr. was far from the first to mislead about the dangerous childhood disease",
-   "author": "Shawna Williams",
-   "date": "2026-12-22T13:00:00.000Z"
-  },
-  {
    "source": "Aeon",
    "title": "Mapping our dynamic minds",
    "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
@@ -467,14 +467,6 @@
    "blurb": "In our monthly Bookmarks column, the Paris Review editors compile passages we liked in that month's new releases.",
    "author": "The Paris Review",
    "date": "2026-12-04T15:00:09.000Z"
-  },
-  {
-   "source": "Aeon",
-   "title": "When I vanished",
-   "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-   "blurb": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
-   "author": "Webb Wright",
-   "date": "2026-12-04T11:00:00.000Z"
   },
   {
    "source": "The Paris Review",
