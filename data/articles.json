@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:38:52.183Z",
+ "updated": "2026-12-26T06:22:08.639Z",
  "report": [
   {
    "source": "Aeon",
@@ -24,10 +24,34 @@
   },
   {
    "source": "The Cut",
-   "count": 18
+   "count": 17
   }
  ],
  "articles": [
+  {
+   "source": "Nautilus",
+   "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
+   "blurb": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy",
+   "author": "David Nield",
+   "date": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+   "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
+   "blurb": "A success story for conservationists",
+   "author": "David Nield",
+   "date": "2026-12-25T15:00:00.000Z"
+  },
+  {
+   "source": "Nautilus",
+   "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+   "url": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917/",
+   "blurb": "The flow of the seasons",
+   "author": "David Nield",
+   "date": "2026-12-25T13:00:00.000Z"
+  },
   {
    "source": "Nautilus",
    "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
@@ -189,14 +213,6 @@
    "date": "2026-12-23T14:49:16.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "The Best Images from the James Webb Space Telescope",
-   "url": "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840/",
-   "blurb": "On the fifth anniversary of its launch",
-   "author": "David Nield",
-   "date": "2026-12-23T13:00:00.000Z"
-  },
-  {
    "source": "The Cut",
    "title": "Where Jennifer Fisher Gets the Perfect White T-Shirt",
    "url": "http://www.thecut.com/article/where-jennifer-fisher-gets-the-perfect-white-t-shirt.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
@@ -269,36 +285,12 @@
    "date": "2026-12-22T21:46:04.000Z"
   },
   {
-   "source": "Nautilus",
-   "title": "The Colorful Science Behind a Peacock’s Shimmer",
-   "url": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
-   "blurb": "Iridescence in bird feathers relies on perfect stacking",
-   "author": "Devin Reese",
-   "date": "2026-12-22T21:00:00.000Z"
-  },
-  {
    "source": "Literary Hub",
    "title": "Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.",
    "url": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/",
    "blurb": "There are some things I expect to see soaring through the air above a hockey rink—a slapped puck, a lobbed beer, a knocked free tooth—but a book by Kierkegaard was not one of them. But that’s exactly what happened over",
    "author": "James Folta",
    "date": "2026-12-22T19:29:52.000Z"
-  },
-  {
-   "source": "The Cut",
-   "title": "Emma Stone People-Pleased Through Giving Birth",
-   "url": "http://www.thecut.com/article/emma-stone-people-pleased-through-giving-birth.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-   "blurb": "She really wanted to make sure everyone was “having a good time.”",
-   "author": "Sam Reed",
-   "date": "2026-12-22T19:24:11.000Z"
-  },
-  {
-   "source": "Nautilus",
-   "title": "The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework",
-   "url": "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833/",
-   "blurb": "And we finally tracked it down",
-   "author": "David Nield",
-   "date": "2026-12-22T19:00:00.000Z"
   },
   {
    "source": "Aeon",
